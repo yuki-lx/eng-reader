@@ -1,0 +1,9 @@
+{
+  "name": "精读 · English Reader",
+  "short_name": "精读",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#fbfaf7",
+  "icons": []
+}
